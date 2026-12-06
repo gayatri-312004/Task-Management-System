@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-layer-group"></i>
+            <h2>TaskFlow</h2>
+        </div>
+        <ul class="nav-links">
+            <li class="active">
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i> Dashboard
+                </a>
+            </li>
+            <li>
+                <a href="p1.html">
+                    <i class="fa-solid fa-plus"></i> Create Task
+                </a>
+            </li>
+            <li>
+                <a href="p2.html">
+                    <i class="fa-solid fa-list-check"></i> Manage Tasks
+                </a>
+            </li>
+            <li>
+                <a href="p3.html">
+                    <i class="fa-solid fa-user"></i> Profile
+                </a>
+            </li>
+        </ul>
+
+        <div class="nav-right" style="display: flex; gap: 15px; align-items: center;">
+            <button id="themeBtn" title="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <img src="https://i.pravatar.cc/40" alt="profile" class="profile-img" style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #4f46e5; object-fit: cover;">
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1 id="welcomeText">Welcome Back, Gayatri!</h1>
+            <p>Manage your tasks efficiently and boost productivity</p>
+            <a href="p1.html" class="btn-primary">+ Create New Task</a>
+        </section>
+
+        <section class="dashboard">
+            <div class="card total">
+                <i class="fa-solid fa-list-check fa-2x"></i>
+                <h3>Total Tasks</h3>
+                <h2 id="totalTask">0</h2>
+            </div>
+            <div class="card completed">
+                <i class="fa-solid fa-circle-check fa-2x"></i>
+                <h3>Completed</h3>
+                <h2 id="completedTask">0</h2>
+            </div>
+            <div class="card pending">
+                <i class="fa-solid fa-clock fa-2x"></i>
+                <h3>Pending</h3>
+                <h2 id="pendingTask">0</h2>
+            </div>
+            <div class="card priority">
+                <i class="fa-solid fa-fire fa-2x"></i>
+                <h3>High Priority</h3>
+                <h2 id="highTask">0</h2>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <h2>Today's Progress</h2>
+                <span id="progressPercent" style="font-weight: 700; color: #4f46e5;">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+            </div>
+        </section>
+
+        <section class="recent-tasks" style="width: 90%; margin: 30px auto;">
+            <h2 style="margin-bottom: 15px; font-size: 24px;">Recent Tasks</h2>
+            <div class="task-container" id="recentTaskContainer">
+                <!-- Recent tasks dynamically loaded via script.js will appear here -->
+            </div>
+        </section>
+    </main>
+
+    <div class="toast" id="toast" style="display: none; position: fixed; bottom: 20px; right: 20px; background: #10b981; color: white; padding: 15px 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); z-index: 1000;">
+        Task Added Successfully
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

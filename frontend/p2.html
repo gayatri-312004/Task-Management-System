@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Manage Tasks | TaskFlow</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+
+<body>
+
+
+
+<nav class="navbar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-layer-group"></i>
+
+<h2>TaskFlow</h2>
+
+</div>
+
+
+
+
+
+<ul class="nav-links">
+
+
+<li>
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+
+
+
+
+<li>
+
+<a href="p1.html">
+
+<i class="fa-solid fa-plus"></i>
+
+Create Task
+
+</a>
+
+</li>
+
+
+
+
+
+
+<li class="active">
+
+<a href="p2.html">
+
+<i class="fa-solid fa-list-check"></i>
+
+Manage Tasks
+
+</a>
+
+</li>
+
+
+
+
+
+
+
+<li>
+
+<a href="p3.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+
+
+
+
+
+<div class="nav-right">
+
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+
+
+<img src="https://i.pravatar.cc/50"
+class="profile-img">
+
+
+</div>
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+<main class="manage-container">
+
+
+
+
+
+<div class="manage-header">
+
+
+<div>
+
+
+<h1>
+
+<i class="fa-solid fa-list-check"></i>
+
+Manage Tasks
+
+</h1>
+
+
+
+<p>
+
+Organize • Track • Complete • Stay Productive
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+<a href="p1.html" class="new-task-btn">
+
+
+<i class="fa-solid fa-plus"></i>
+
+New Task
+
+
+</a>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- Search -->
+
+
+<div class="task-tools">
+
+
+
+<div class="search-box">
+
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+
+<input
+
+type="text"
+
+id="searchTask"
+
+placeholder="Search tasks...">
+
+
+</div>
+
+
+
+
+
+<select id="sortTask">
+
+
+<option value="">
+
+Sort Tasks
+
+</option>
+
+
+<option value="newest">
+
+Newest
+
+</option>
+
+
+<option value="priority">
+
+Priority
+
+</option>
+
+
+<option value="completed">
+
+Completed
+
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="filters">
+
+
+<button
+
+class="filter-btn active"
+
+data-filter="all">
+
+All Tasks
+
+</button>
+
+
+
+
+<button
+
+class="filter-btn"
+
+data-filter="pending">
+
+Pending
+
+</button>
+
+
+
+
+
+<button
+
+class="filter-btn"
+
+data-filter="completed">
+
+Completed
+
+</button>
+
+
+
+
+
+<button
+
+class="filter-btn"
+
+data-filter="high">
+
+High Priority
+
+</button>
+
+
+
+</div>
+
+
+
+
+<div class="task-grid" id="taskContainer">
+
+
+
+</div>
+
+
+
+<div class="toast" id="toast">
+
+
+<span></span>
+
+
+</div>
+
+
+
+<div id="loader" class="loader">
+
+
+<div class="spinner"></div>
+
+
+</div>
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>

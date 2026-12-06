@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Task | TaskFlow</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-layer-group"></i>
+
+<h2>TaskFlow</h2>
+
+</div>
+
+
+
+
+<ul class="nav-links">
+
+
+<li>
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+
+
+<li class="active">
+
+<a href="p1.html">
+
+<i class="fa-solid fa-plus"></i>
+
+Create Task
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="p2.html">
+
+<i class="fa-solid fa-list-check"></i>
+
+Manage Tasks
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="p3.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+
+<div class="nav-right">
+
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+
+
+<img src="https://i.pravatar.cc/50"
+
+class="profile-img"
+
+alt="Profile">
+
+
+
+</div>
+
+
+
+</nav>
+
+
+<section class="create-banner">
+
+
+<h1>
+
+<i class="fa-solid fa-plus"></i>
+
+Create New Task
+
+</h1>
+
+
+
+<p>
+
+Add your daily tasks and manage your productivity easily.
+
+</p>
+
+
+
+</section>
+
+
+<main class="task-page">
+
+
+<div class="task-card">
+
+
+
+<div class="task-header">
+
+
+
+<div class="task-icon">
+
+
+<i class="fa-solid fa-list-check"></i>
+
+
+</div>
+
+
+
+
+<div>
+
+
+<h2>Create New Task</h2>
+
+
+<p>
+Fill the details below to create a new task.
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<form id="taskForm">
+
+
+<label>
+
+Task Title
+
+</label>
+
+<div class="input-box">
+
+
+<i class="fa-solid fa-pencil"></i>
+
+<input
+
+type="text"
+
+id="title"
+
+placeholder="Enter task title"
+
+required>
+
+
+</div>
+
+<label>
+
+Description
+
+</label>
+
+
+
+<div class="input-box textarea-box">
+
+
+<i class="fa-solid fa-align-left"></i>
+
+
+
+<textarea
+
+id="description"
+
+placeholder="Write task description..."
+
+required>
+
+</textarea>
+
+</div>
+
+<label>
+
+Priority
+
+</label>
+
+
+
+
+<div class="input-box">
+
+
+<i class="fa-solid fa-fire"></i>
+
+
+
+<select id="priority">
+
+
+<option value="High">
+
+🔥 High
+
+</option>
+
+<option value="Medium">
+
+🟡 Medium
+
+</option>
+
+<option value="Low">
+
+🟢 Low
+
+</option>
+
+
+
+</select>
+
+
+</div>
+
+<label>
+
+Category
+
+</label>
+
+
+
+<div class="input-box">
+
+
+<i class="fa-solid fa-folder"></i>
+
+
+
+<select id="category">
+
+
+<option value="Study">
+
+📚 Study
+
+</option>
+
+<option value="Work">
+
+💼 Work
+
+</option>
+
+<option value="Personal">
+
+🏠 Personal
+
+</option>
+
+
+</select>
+
+
+
+</div>
+
+<label>
+
+Due Date
+
+</label>
+
+
+
+<div class="input-box">
+
+
+<i class="fa-solid fa-calendar-days"></i>
+
+
+
+<input
+
+type="date"
+
+id="dueDate"
+
+required>
+
+
+</div>
+
+<div class="task-status">
+
+
+<i class="fa-solid fa-circle-info"></i>
+
+
+
+<span>
+
+Status will be automatically set to
+
+<b>
+
+Pending
+
+</b>
+
+
+</span>
+
+
+
+</div>
+
+<button
+
+class="add-btn"
+
+type="submit">
+
+
+
+<i class="fa-solid fa-plus"></i>
+
+
+Create Task
+
+
+
+</button>
+
+
+
+
+</form>
+
+
+
+</div>
+
+
+</main>
+
+<div id="toast" class="toast">
+
+
+<i class="fa-solid fa-circle-check"></i>
+
+
+
+<span>
+
+Task Added Successfully
+
+</span>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>
+
+
+
+
